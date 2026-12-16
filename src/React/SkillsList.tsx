@@ -42,9 +42,9 @@ const SkillsList = () => {
   };
 
   return (
-    <div className="text-left pt-3 md:pt-9">
+    <div id="skills" className="text-left pt-3 md:pt-9">
       <h3 className="text-[var(--white)] text-3xl md:text-4xl font-semibold md:mb-6">
-        Focus ...
+        Technical skills
       </h3>
 
       <ul className="space-y-4 mt-4 text-lg">
