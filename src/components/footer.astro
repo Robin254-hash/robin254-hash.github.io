@@ -4,7 +4,7 @@ import LikeButton from "../React/LikeButton.tsx";
 const currentYear = new Date().getFullYear();
 ---
 
-<footer class="w-full py-12 border-t border-[#ffffff10]">
+<footer class="w-full py-12 bg-[#080C11] border-t border-[rgba(56,189,248,0.35)] text-[var(--white)]">
   <div class="max-w-5xl mx-auto px-6">
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-10">
       <div class="flex flex-col lg:items-start items-center space-y-6 gap-9">
@@ -22,7 +22,7 @@ const currentYear = new Date().getFullYear();
                 label: "LinkedIn",
               },
               {
-                href: "mailto:alfarobb83@gmail.com",
+                href: "mailto:alfarobbs83@gmail.com",
                 icon: '<svg xmlns="http://www.w3.org/2000/svg" width="2.1em" height="2.1em" viewBox="0 0 24 24"><path fill="currentColor" d="m18.73 5.41l-1.28 1L12 10.46L6.55 6.37l-1.28-1A2 2 0 0 0 2 7.05v11.59A1.36 1.36 0 0 0 3.36 20h3.19v-7.72L12 16.37l5.45-4.09V20h3.19A1.36 1.36 0 0 0 22 18.64V7.05a2 2 0 0 0-3.27-1.64"/></svg>',
                 label: "Email",
               },
@@ -33,7 +33,7 @@ const currentYear = new Date().getFullYear();
                 class="flex flex-col items-center group"
                 aria-label={link.label}
               >
-                <div class="text-[var(--white-icon)] hover:text-[var(--white)] transition duration-300 ease-in-out">
+                <div class="text-[var(--white-icon)] hover:text-[var(--sec)] transition duration-300 ease-in-out">
                   <div set:html={link.icon} />
                 </div>
               </a>

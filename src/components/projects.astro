@@ -41,10 +41,12 @@ const projects: Project[] = [
 ---
 
 <section
-  id="projects"
-  class="py-12 border-t border-[#ffffff10] text-[var(--white)]"
+ id="projects"
+  class="projects-section relative isolate overflow-hidden py-16 border-t border-[#ffffff10] text-[var(--white)]"
 >
-  <div class="max-w-5xl mx-auto">
+<div class="projects-accent" aria-hidden="true"></div>
+
+  <div class="relative z-10 max-w-5xl mx-auto">
     <h2 class="text-lg text-[var(--sec)] mb-2 shiny-sec">My work</h2>
     <h3 class="text-4xl md:text-5xl font-medium mb-8">Projects</h3>
 
@@ -148,3 +150,46 @@ const projects: Project[] = [
     </a>
   </div>
 </section>
+<style>
+  .projects-accent {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 65%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+
+    background: linear-gradient(
+      135deg,
+      rgba(23, 36, 58, 0.05),
+      rgba(23, 36, 58, 0.65)
+    );
+
+    clip-path: polygon(42% 0, 100% 0, 100% 100%, 0 100%);
+  }
+
+  .projects-accent::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+      100deg,
+      transparent 34.5%,
+    rgba(56, 189, 248, 0.95) 34.9%,
+    rgba(68, 198, 254, 0.95) 35.1%,
+    transparent 35.5%
+    );
+
+    filter: drop-shadow(0 0 5px rgba(56, 189, 248, 0.65));
+  }
+
+  @media (max-width: 768px) {
+    .projects-accent {
+      width: 90%;
+      height: 360px;
+      opacity: 0.65;
+    }
+  }
+</style>

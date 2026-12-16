@@ -1,8 +1,10 @@
 
-<section id="contact" class="w-full py-12 border-t border-[#ffffff10]">
-  <div class="max-w-5xl mx-auto">
+<section id="contact"
+  class="contact-section relative isolate overflow-hidden w-full py-16 border-t border-[#ffffff10]">
+  <div class="relative z-10 max-w-5xl mx-auto">
     <h2 class="text-lg text-[var(--sec)] mb-2 shiny-sec">
       Let's talk
+      <div class="contact-accent" aria-hidden="true"></div>
     </h2>
 
     <h3 class="text-4xl md:text-5xl font-medium text-[var(--white)] mb-6">
@@ -69,3 +71,45 @@
     </div>
   </div>
 </section>
+<style>
+  .contact-accent {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 55%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+
+    background: linear-gradient(
+      135deg,
+      rgba(23, 36, 58, 0.05),
+      rgba(23, 36, 58, 0.65)
+    );
+
+    clip-path: polygon(45% 0, 100% 0, 100% 100%, 0 100%);
+  }
+
+  .contact-accent::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+      160deg,
+      transparent 44.5%,
+      rgba(56, 189, 248, 0.9) 44.9%,
+      rgba(56, 189, 248, 0.9) 45.1%,
+      transparent 45.5%
+    );
+
+    filter: drop-shadow(0 0 5px rgba(56, 189, 248, 0.65));
+  }
+
+  @media (max-width: 768px) {
+    .contact-accent {
+      width: 90%;
+      opacity: 0.65;
+    }
+  }
+</style>
